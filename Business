@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Beat Builders - DJ Service</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Poppins, Arial, sans-serif;
+            background: #000;
+            color: #fff;
+        }
+
+        /* HERO SECTION */
+        .hero {
+            background: url('https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=1600&q=80') center/cover;
+            height: 90vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .hero h1 {
+            font-size: 50px;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            font-weight: 800;
+            text-shadow: 2px 2px 5px #000;
+        }
+
+        .hero p {
+            font-size: 20px;
+            margin-top: 10px;
+            text-shadow: 1px 1px 3px #000;
+        }
+
+        .btn {
+            margin-top: 20px;
+            padding: 12px 30px;
+            background: #ff0077;
+            color: white;
+            border-radius: 30px;
+            text-decoration: none;
+            font-size: 18px;
+            border: 2px solid #ff0077;
+            transition: .3s;
+        }
+
+        .btn:hover {
+            background: transparent;
+            color: #ff0077;
+        }
+
+        /* SERVICES SECTION */
+        .services {
+            padding: 50px 20px;
+            text-align: center;
+            background: #111;
+        }
+
+        .services h2 {
+            font-size: 32px;
+            text-transform: uppercase;
+        }
+
+        .service-box {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-top: 30px;
+            gap: 30px;
+        }
+
+        .card {
+            background: #1a1a1a;
+            width: 300px;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0px 0px 10px #000;
+        }
+
+        .card h3 {
+            font-size: 22px;
+            margin-bottom: 10px;
+        }
+
+        /* FOOTER */
+        footer {
+            background: #000;
+            padding: 20px;
+            text-align: center;
+            font-size: 16px;
+            border-top: 1px solid #222;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div>
+            <h1>The Beat Builders</h1>
+            <p>Your Trusted Partner • Fast • Reliable • Affordable</p>
+            <a href="contact.html" class="btn">Book Your DJ Now</a>
+        </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="services">
+        <h2>Our DJ Services</h2>
+
+        <div class="service-box">
+            <div class="card">
+                <h3>Wedding DJ</h3>
+                <p>Make your wedding unforgettable with beats that match your vibe.</p>
+            </div>
+
+            <div class="card">
+                <h3>Club Events</h3>
+                <p>High-energy mixes for clubs, lounges, and night parties.</p>
+            </div>
+
+            <div class="card">
+                <h3>Corporate Shows</h3>
+                <p>Professional sound & lighting for premium corporate events.</p>
+            </div>
+
+            <div class="card">
+                <h3>Private Parties</h3>
+                <p>Birthdays, house parties, gatherings — we make every moment special.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        © 2025 The Beat Builders — DJ Service. All rights reserved.
+    </footer>
+
+</body>
+</html>
